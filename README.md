@@ -18,12 +18,12 @@ A curated directory and reference hub for the **M-VAVE FM1** synthesizer (powere
 
 ## 📚 Project Documentation & Quick Navigation
 
-* 🎹 **[1. Custom & Alternative Firmwares](#1-custom--alternative-firmwares)**
-  * **[1.1. Sound, Synthesizer & Groovebox Firmwares](#11-sound-synthesizer--groovebox-firmwares-music--audio)**
-    * [1.1.1. Felucca Ecosystem](#111-felucca-ecosystem-multi-engine-platform--direct-forks) · [1.1.2. SLOOP Ecosystem](#112-sloop-ecosystem-groovebox-core--derived-firmwares) · [1.1.3. FoMni Family](#113-fomni-family-strumplate--chord-instruments) · [1.1.4. Independent & Original](#114-independent--original-engine-firmwares)
-  * **[1.2. Modular Firmware Platforms & Builders](#12-modular-firmware-platforms--builders)**
-  * **[1.3. Gaming, Emulators & Non-Audio Ports](#13-gaming-emulators--non-audio-ports-games--experiments)**
-  * **[1.4. Stock Firmware Patchers & Binary Mods](#14-stock-firmware-patchers--binary-mods)**
+* 🎹 **[Custom & Alternative Firmwares](#custom--alternative-firmwares)**
+  * **[1. Sound, Synthesizer & Groovebox Firmwares](#1-sound-synthesizer--groovebox-firmwares-music--audio)**
+    * [1.1. Felucca Ecosystem](#11-felucca-ecosystem-multi-engine-platform--direct-forks) · [1.2. SLOOP Ecosystem](#12-sloop-ecosystem-groovebox-core--derived-firmwares) · [1.3. FoMni Family](#13-fomni-family-strumplate--chord-instruments) · [1.4. Independent & Original](#14-independent--original-engine-firmwares)
+  * **[2. Modular Firmware Platforms & Builders](#2-modular-firmware-platforms--builders)**
+  * **[3. Gaming, Emulators & Non-Audio Ports](#3-gaming-emulators--non-audio-ports-games--experiments)**
+  * **[4. Stock Firmware Patchers & Binary Mods](#4-stock-firmware-patchers--binary-mods)**
 * 📦 **[Official Stock Firmware & SDK](OFFICIAL_FIRMWARE.md):** Official factory firmware (V15/V16), open-source SDK (`fm1_open`), official Web Workbench, `M-UPGRADE-FM1.app`, rollback guidelines, and stock binary patchers.
 * 🛠️ **[Tools, Emulators & External Resources](RESOURCES.md):** Hardware recovery flashers, bootloaders, in-browser emulators, web patch editors/librarians, articles, press reviews, and community hubs.
 * 🔬 **[Hardware Architecture & Reverse Engineering](REVERSE_ENGINEERING.md):** Deep technical documentation, JieLi AC791N architecture, memory maps, OTA MIDI SysEx protocol, unbricking vectors, and disassembly.
@@ -31,15 +31,15 @@ A curated directory and reference hub for the **M-VAVE FM1** synthesizer (powere
 
 ---
 
-## 1. Custom & Alternative Firmwares
+## Custom & Alternative Firmwares
 
 Community-developed custom firmwares, mods, and experimental firmware projects for the M-VAVE FM-1, clearly divided into sound/groovebox instruments, modular builders, games and non-audio ports, and stock binary patchers:
 
-### 1.1. Sound, Synthesizer & Groovebox Firmwares (Music & Audio)
+### 1. Sound, Synthesizer & Groovebox Firmwares (Music & Audio)
 
 Community musical firmwares organized by architectural family and lineage — the **Felucca** multi-engine platform, the **SLOOP** live groovebox ecosystem, the **FoMni** chord harp branch, and standalone independent engines:
 
-#### 1.1.1. Felucca Ecosystem (Multi-Engine Platform & Direct Forks)
+#### 1.1. Felucca Ecosystem (Multi-Engine Platform & Direct Forks)
 
 Firmwares built upon or directly forked from the foundational open-source multi-engine **Felucca** synthesizer core by Hügelton Instruments:
 
@@ -124,7 +124,7 @@ Firmwares built upon or directly forked from the foundational open-source multi-
 | 77 | **FIENDBOX by emilystgeist**<br>[GitHub](https://github.com/emilystgeist/fiendbox) \| [Web Emulator / Try It](https://emilystgeist.github.io/fiendbox/) \| [Guide](https://github.com/emilystgeist/fiendbox/blob/main/docs/GUIDE.md)<br>**License:** Open Source (GPL-3.0). Fork of GHOULBOX and Felucca with ideas from JIANT FM. | **Concept:** Dark, occult "demon synth" groovebox firmware tailored for dungeon synth and classic JRPG dungeon atmospheres (Shin Megami Tensei, King's Field, Shadow Hearts).<br>**Features:**<br>• **Five Dark Atmospheric Scenes:** LABYRINTH (industrial crawl), RUINS (drone), SHRINE (church organ, frozen clouds, bowed psaltery, mellotron flute), GOTHIC (virginal, pipe organ, harmonium), and BLANK.<br>• **Familiars & The Coven:** Animated graphic Familiars drawn on EDIT pages whose horns, ripples, and eyes mutate in real-time with filter cutoff, resonance, and detune; COVEN home display shows all four track familiars swimming and reacting to volume and hits.<br>• **BYTE & FLOAT LOFI Waves:** 32 bytebeat and 32 floatbeat mathematical formula sound models modulated by ALGO, MOTION, GRIT, and BEND.<br>• **Felucca Platform Base:** 4 tracks, 64-step sequencer, arpeggiator, cathedral reverb, tape saturation, and web backup manager. |
 | 78 | **Guru-600 by Marc Massé (MarcGoudy)**<br>[Website](https://guru-600.com) \| [GitHub](https://github.com/MarcGoudy/guru-600) \| [Web Installer](https://guru-600.com/installer/) \| [Web Editor](https://guru-600.com/editor/) \| [The Firmware Hub](https://thefirmwarehub.com/firmware/guru600/) \| [Download](https://github.com/MarcGoudy/guru-600/releases/latest)<br>**License:** Open Source (GPL-3.0). Built on Felucca. | **Concept:** A Prophet-600 for the FM-1 (`FM-1_600600`): the 1982 polysynth rebuilt as a P600 engine, plus what 1982 could not do.<br>**Features:**<br>• **P600 Engine:** two oscillators per voice with sync, a 24 dB filter with its own envelope, Poly-Mod, LFO and unison; beyond the original, a high-pass filter, a sub-oscillator, noise, a second LFO, Poly-Mod on oscillator A's pulse width, six or eight voices (on the FM-1's second core) and a glide of up to 10 seconds.<br>• **255 Sounds:** the Prophet-600's 100 factory programs under their real names, the free v2022 collection (100) and 55 of its own; MORPH and MUTATE; an equalizer per sound; Prophet-600 .syx sent and read back.<br>• **Playing:** a MIDI keyboard's knobs work at once (an Arturia KeyStep 37 mk2 out of the box); support for the FM-1 Screen Reader; the value you change shown about 2x bigger.<br>• **Around It:** a web editor in 7 languages with a Prophet-600-style panel, Mac and Windows applications that run the whole firmware, a browser emulator, a user guide in 7 languages.<br>• **Hardware:** v1.4.1, tested on real FM-1 hardware with both flash chips (`0x856014` and `0xB36014`). |
 
-#### 1.1.2. SLOOP Ecosystem (Groovebox Core & Derived Firmwares)
+#### 1.2. SLOOP Ecosystem (Groovebox Core & Derived Firmwares)
 
 Firmwares centered around the **SLOOP** 4-track live groovebox workflow and its DX7/sampling expansion forks:
 
@@ -164,7 +164,7 @@ Firmwares centered around the **SLOOP** 4-track live groovebox workflow and its 
 | 32 | **KARMA by eatyourgreensstudio-dotcom**<br>[GitHub](https://github.com/eatyourgreensstudio-dotcom/karma-fm1) \| [Website](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/) \| [Web Installer](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/installer/) \| [Web Editor](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/editor/) \| [Web Simulator](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/emu/) \| [Demo Video](https://youtu.be/lbAX7OYpN2o)<br>**License:** Open Source (GPL-3.0-only). Built upon SLOOP (isod89) and Felucca (Hügelton Instruments), with code from X0X, FM-106, Melodee, JIANT FM and Mutable Instruments' open-source modules. | **Polyphony:** 8-voice budget shared across the 3 synth tracks, plus a dedicated drum track, with dual-core audio rendering.<br>**Concept:** Four-track groovebox built for playing live and for recording into a DAW: one USB cable carries six separate audio stems, the MIDI of every track, and the DAW's clock, transport and song position.<br>**Features:**<br>**Four Tracks:** Track 1 is an acid bass or a Juno-style polysynth; Track 2 is physical modelling built on Mutable Instruments' Elements (strike, pluck, bow or blow a modal resonator); Track 3 runs the synthesis models of Mutable Instruments' Plaits; the drum track uses the drum voices of Erica Synths' open-source LXR-02 firmware, ported, with their own kits.<br>**Sequencer & Song Mode:** 64 steps per track with chords of up to 4 notes, ratchets, accents, slides, chance, fills and parameter locks; song mode with sections A–D in any order, live section chains and song recording.<br>**Generators:** Write every synth part on one key and chord progression, evolving as they play.<br>**USB & DAW:** Class-compliant "FM-1 KARMA" audio interface and MIDI device (no driver); STEMS mode streams six channels (each track plus the effects); MIDI out of the sequencer per track; follows the DAW's clock, play button and song position (tested with Ableton Live).<br>**Effects:** Granular send built on Mutable Instruments' Clouds, reverb, delay and punch-in performance FX.<br>**Visuals:** A pixel-art character per track that reacts to the notes, and a reel-to-reel tape visualiser.<br>**Web Tools:** Browser simulator running the real firmware, a web editor for sounds, songs and backups, and an installer that also returns the FM-1 to M-VAVE's official V15 or V16.<br>## |
 | 33 | **Garden FM by NegativeHoarder**<br>[Reddit Thread & Community Builds](https://www.reddit.com/r/MVaveFM1/comments/1xn9vjd/garden_fm_serum_compressors_delay_lama/)<br>**License:** Open Source (GPL-3.0). Built upon JIANT FM (juanjiant-bit), Felucca, and SLOOP. | **Concept:** Bio-synthetic groovebox and sound design firmware evolution featuring modern wavetable synthesis and boutique studio dynamics.<br>**Features:** Lightweight Serum-lite wavetable synth engine; sampled Delay Lama vocal chant synthesis; Moog-style resonant ladder filter model for the Analog engine; emulations of iconic hardware compressors (DBX 160, Teletronix LA-2A, Fairchild 670); streamlined 12-style track generator with a dedicated Melodic control; expanded Monk Synth (5 monks across 8 tracks); colorful reworked UI with real-time X/Y oscilloscope visualizer. |
 
-#### 1.1.3. FoMni Family (Strumplate & Chord Instruments)
+#### 1.3. FoMni Family (Strumplate & Chord Instruments)
 
 Suzuki Omnichord and Japanese Shigin accompaniment instruments featuring strumplate and chord-shaping workflows:
 
@@ -176,7 +176,7 @@ Suzuki Omnichord and Japanese Shigin accompaniment instruments featuring strumpl
 | 4 | **FM-1 Pocket Guitar by xMagElonx**<br>[GitHub](https://github.com/xMagElonx/fm1-guitar) \| [Web Emulator & Releases](https://fm1-tone-engine.app.workbuddy.host/guitar-fw/)<br>**License:** Open Source (GPL-3.0). Pure C99 guitar strumming and chord voicing layer for the FM-1. | **Polyphony:** Polyphonic acoustic/electric string modeling engine with per-string voice allocation and realistic micro-delay onset pick modeling (~65 ms strum spread).<br>**Concept:** Virtual acoustic and electric guitar performance instrument mapping the FM-1's 27 keys into an interactive fretboard and strumming surface.<br>**Features:**<br>**Strings & Chords Keybed Layout:** 11 black keys silently select chords while the 16 white keys act as individual strings for realistic arpeggios, fingerpicking, and automated down/up stroke strumming with velocity dynamics, chucking, and palm muting.<br>**On-Device Chord Library Editor:** Dedicated `ACTIONS -> CHORD LIBRARY` configuration page allowing users to customize and reassign all 11 black key chord slots to any root and chord quality with persistent saving across power cycles.<br>**Auto-Rhythm Looper:** Dedicated rhythm keys trigger full bars of genre strumming patterns (folk, pop, punk, reggae) that loop while held and seamlessly finish at bar boundaries upon release.<br>**5 Factory Timbres & Key Change:** Gapless on-the-fly timbre switching at measure boundaries and mid-song instant transposition. |
 | 5 | **Jambox FM-1 by RayDNoper**<br>[GitHub](https://github.com/RayDNoper/fm1-fomnium)<br>**License:** Open Source (GPL-3.0). Built upon FoMni-1. | **Concept:** Omnichord-style chord strumming performance firmware incorporating Yamaha DX7 voices, chord progression sequences, reggae accompaniment rhythms, and an algorithmic melody maker.<br>## |
 
-#### 1.1.4. Independent & Original Engine Firmwares
+#### 1.4. Independent & Original Engine Firmwares
 
 Firmwares featuring original sound engines, written-from-scratch architectures, or specialized controller frameworks:
 
@@ -330,7 +330,7 @@ Firmwares featuring original sound engines, written-from-scratch architectures, 
 | 146 | **Lowrey FM**<br>[Reddit Announcement (v1.1)](https://www.reddit.com/r/MVaveFM1/comments/1y7vujk/lowrey_fm_v11_updateweb_emulator/)<br>**License:** Open Source. | **Concept:** Lo-fi 1970s home organ (Lowrey Teenie Genie) and vintage thrift-store keyboard firmware for the M-VAVE FM-1.<br>**Features:** Vintage organ voices, lo-fi drum/organ rhythms, Yamaha PS-20 style tones, Mellotron flute samples, and a browser-based WebAssembly emulator (v1.1). |
 | 147 | **VizardFM**<br>[Website, Playground & Web Installer](https://vizardfm.com/) \| [Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1y7h5ow/vizardfm_visualization_firmware/)<br>**License:** Open Source. Built on `felucca-bsp`. | **Concept:** Hardware and browser-linked audio-visualization firmware for the M-VAVE FM-1.<br>**Features:**<br>• **Dual-Display & Web Sync:** Renders real-time audio-reactive visuals on the 240×240 TFT screen while syncing bi-directionally over USB-C (WebMIDI) or Wi-Fi to a high-res browser stage with MP4 video/audio recording.<br>• **Visual & FX Engine:** 9 built-in visualizers, custom GLSL shader slot, 28 color palettes, 15 momentary white-key FX, auto-BPM detection, and USB-C / browser mic audio input. |
 
-### 1.2. Modular Firmware Platforms & Builders
+### 2. Modular Firmware Platforms & Builders
 
 
 | # | Name, Author, License & Links | Description & Features |
@@ -348,7 +348,7 @@ Firmwares featuring original sound engines, written-from-scratch architectures, 
 | 11 | **EXTRATONE CORE by Fabio Massimo Pasquazzi**<br>[GitHub](https://github.com/fabiomassimopasquazzi/dinghy)<br>**License:** Open Source (GPL-3.0). Built on Dinghy. | **Concept:** Extreme high-speed FM kick synthesizer and bassline engine designed for Extratone, Speedcore, and Terrorcore (up to 1000+ BPM).<br>**Features:** Single-voice dedicated percussion engine featuring ultra-fast pitch envelopes, AHDR amplitude modulation, 24 dB/oct resonant low-pass filter, and high-rate key retriggers. |
 | 12 | **Patchwerk by Matt Kuebrich**<br>[GitHub](https://github.com/MattKuebrich/patchwerk) \| [Website & Installer](https://mattkuebrich.com/patchwerk/) | Modular synthesizer with on-device virtual cables, oscillators, filters, sequencers and effects, plus a browser patch editor and emulator. |
 
-### 1.3. Gaming, Emulators & Non-Audio Ports (Games & Experiments)
+### 3. Gaming, Emulators & Non-Audio Ports (Games & Experiments)
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -376,7 +376,7 @@ Firmwares featuring original sound engines, written-from-scratch architectures, 
 | 22 | **ARCADE RAT by Stack Trace**<br>[GitHub](https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1) \| [Releases & `.fwsc`](https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/tag/v1.0.0) \| [Landing Page](https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/) \| [Web Simulator](https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/web/fm1_pacman_preview.html) \| [Web Configurator](https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/web/configurator.html) \| [Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1xrsqhw/custom_firmware_release_arcade_rat_v10_8_classic/)<br>**License:** GPL-3.0 with linking exception; built on FM1 Open. | **Concept:** Retro arcade audio-visual firmware combining arcade-inspired games, sound-chip synthesis, a 16-step tracker, sound effects and speech. The project describes eight arcade engines and support for both Puya and UCUN flash IDs; these feature and compatibility claims are not independently verified here. |
 | 23 | **DOOM Music Firmware**<br>[Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1y81kj2/doom_music_firmware/) | **Concept:** Experimental firmware dedicated to playing classic *DOOM* soundtrack music on the M-VAVE FM-1 hardware. |
 
-### 1.4. Stock Firmware Patchers & Binary Mods
+### 4. Stock Firmware Patchers & Binary Mods
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
