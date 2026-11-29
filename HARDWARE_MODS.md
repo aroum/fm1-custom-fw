@@ -43,6 +43,11 @@ Community hardware modifications, 3D-printable enclosures, ergonomic upgrades, a
    * **Hardware Specs:** Standard 6 mm 18-tooth knurled shaft (`WH148 AG3` type; do not use D-shaft).
    * **Dimensions & Solutions:** Tight clearances require outer diameter caps between 8.5 mm and 10 mm for edge knobs, and up to 11–13 mm for center controls. Community members share 3D printable STL models (Printables) and recommend compact aluminum/plastic slip-on toppers (AliExpress, Thonk) requiring no soldering.
 
+10. **[m-card (Solderless microSD Card Add-on) by Julius Vitkauskas (jvitkauskas)](https://github.com/jvitkauskas/m-card) ([Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1y7sn4m/mcard_and_mapps_an_sd_card_for_the_fm1_and_smk37/)):**
+    * **License:** CC0 (Public Domain KiCad PCB files).
+    * **Concept:** Solderless hardware add-on PCB that adds a **microSD card slot** to the M-VAVE FM-1 and SMK-37 by tapping inline with the display ribbon cable—no permanent soldering to the mainboard required.
+    * **Features:** Works with `m-bootloader` and `m-apps` to boot RAM-resident apps, play MP3s, and swap full flash firmware slots directly from the SD card.
+
 ---
 
 *Related documents: [README.md](README.md) (Custom Firmwares Catalog) | [REVERSE_ENGINEERING.md](REVERSE_ENGINEERING.md) (Hardware & OTA Protocol Reference) | [OFFICIAL_FIRMWARE.md](OFFICIAL_FIRMWARE.md) (Stock Firmware Reference).*
