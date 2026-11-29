@@ -18,7 +18,12 @@ A curated directory and reference hub for the **M-VAVE FM1** synthesizer (powere
 
 ## 📚 Project Documentation & Quick Navigation
 
-* 🎹 **[Custom & Alternative Firmwares](#1-custom--alternative-firmwares)** *(Below in this document: 270+ community firmwares across Felucca, SLOOP, FoMni, Independent, Modular, and Games)*
+* 🎹 **[1. Custom & Alternative Firmwares](#1-custom--alternative-firmwares)**
+  * **[1.1. Sound, Synthesizer & Groovebox Firmwares](#11-sound-synthesizer--groovebox-firmwares-music--audio)**
+    * [1.1.1. Felucca Ecosystem](#111-felucca-ecosystem-multi-engine-platform--direct-forks) · [1.1.2. SLOOP Ecosystem](#112-sloop-ecosystem-groovebox-core--derived-firmwares) · [1.1.3. FoMni Family](#113-fomni-family-strumplate--chord-instruments) · [1.1.4. Independent & Original](#114-independent--original-engine-firmwares)
+  * **[1.2. Modular Firmware Platforms & Builders](#12-modular-firmware-platforms--builders)**
+  * **[1.3. Gaming, Emulators & Non-Audio Ports](#13-gaming-emulators--non-audio-ports-games--experiments)**
+  * **[1.4. Stock Firmware Patchers & Binary Mods](#14-stock-firmware-patchers--binary-mods)**
 * 📦 **[Official Stock Firmware & SDK](OFFICIAL_FIRMWARE.md):** Official factory firmware (V15/V16), open-source SDK (`fm1_open`), official Web Workbench, `M-UPGRADE-FM1.app`, rollback guidelines, and stock binary patchers.
 * 🛠️ **[Tools, Emulators & External Resources](RESOURCES.md):** Hardware recovery flashers, bootloaders, in-browser emulators, web patch editors/librarians, articles, press reviews, and community hubs.
 * 🔬 **[Hardware Architecture & Reverse Engineering](REVERSE_ENGINEERING.md):** Deep technical documentation, JieLi AC791N architecture, memory maps, OTA MIDI SysEx protocol, unbricking vectors, and disassembly.
