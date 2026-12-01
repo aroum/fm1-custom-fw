@@ -4,11 +4,11 @@ A comprehensive directory of software tools, web editors, emulators, flashers, d
 
 ---
 
-## 3. External References & Resources
+## 1. External References & Resources
 
 Useful open-source tools, documentation, and SDK repositories:
 
-### 3.1. Hardware Recovery, Bootloaders & Firmware Flashers
+### 1.1. Hardware Recovery, Bootloaders & Firmware Flashers
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -42,7 +42,7 @@ Useful open-source tools, documentation, and SDK repositories:
 * **[M-Unbricker by Julius Vitkauskas](https://jvitkauskas.github.io/m-apps/unbricker) ([GitHub m-apps](https://github.com/jvitkauskas/m-apps)):** Web-based unbricker using a working FM-1 or SMK-37 as a temporary RAM-loaded recovery helper (`m-apps`) to revive an unresponsive device over USB-C without a computer or custom flasher hardware. Restores bootloader and firmware across both Puya (`0x856014`) and UCUN / UC25HQ80 (`0xB36014`) flash chips.
 * **MvaveFM1Unbricker antivirus report:** A user reported a Defender detection in [this discussion](https://www.reddit.com/r/MVaveFM1/comments/1xu1d30/severe_virus_in_mvavefm1unbricker/). The author disputes the detection; neither malware nor a false positive has been independently established here.
 
-### 3.2. Reverse Engineering, Disassembly & Decompilation
+### 1.2. Reverse Engineering, Disassembly & Decompilation
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -54,7 +54,7 @@ Useful open-source tools, documentation, and SDK repositories:
 | 6 | **jl-misctools Repository**<br>[GitHub](https://github.com/kagaimiq/jl-misctools) | Utilities for inspecting and converting JieLi firmware containers, key files, and UI resources. |
 | 7 | **M-VAVE SMK-37 PRO Reverse Engineering Gist (by probonopd)**<br>[GitHub](https://gist.github.com/probonopd/18b3ed65a69d0229eb630c47d7e316dc) | Research notes on unpacking `.fwsc` firmware files for the M-VAVE SMK-37 PRO (DX7 FM MIDI keyboard) and identifying the underlying JieLi AC791N platform structure using `jl-misctools`. |
 
-### 3.3. Vendor SDKs, Architecture & JieLi Community Research
+### 1.3. Vendor SDKs, Architecture & JieLi Community Research
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -62,7 +62,7 @@ Useful open-source tools, documentation, and SDK repositories:
 | 2 | **JieLi AC79 Official Peripheral Documentation**<br>[Project Link](https://doc.zh-jieli.com/AC79/zh-cn/release_v1.0.3/module_example/peripherals/sd.html) | Official documentation covering AC79xx series peripheral hardware modules (SD controller, GPIO, UART, SPI, I2S). |
 | 3 | **JieLi SoC Forum Thread (esp8266.ru)**<br>[Project Link](https://esp8266.ru/forum/threads/jl-soc.5500/) | Community research thread discussing JieLi SoCs, SDKs, toolchains, flash recovery, and hardware boot modes. |
 
-### 3.4. Emulators, Simulators & Virtual Instruments
+### 1.4. Emulators, Simulators & Virtual Instruments
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -84,7 +84,7 @@ Useful open-source tools, documentation, and SDK repositories:
 | 16 | **Luka by kamil-in**<br>[GitHub](https://github.com/kamil-in/luka) \| [Web Player](https://kamil-in.github.io/luka/) \| [Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1xwvzv4/luka_open_source_play_multiple_fm1_firmwares_at/)<br>**License:** Open Source (GPL-3.0). | **Platform:** Browser-based multi-instance web player and jam station (optimized for desktop Chrome and Edge).<br>**Concept:** In-browser emulator and host running multiple real M-VAVE FM-1 community custom firmwares simultaneously with zero installation, accounts, or physical hardware required.<br>**Features:** Runs up to 4 virtual FM-1 units concurrently across independent virtual screens (e.g. layering a drone, a drum machine, and a lead synth simultaneously). Features interactive silicone keys, drag/scroll knob encoders, 240 × 240 simulated displays, Web MIDI controller support, and pre-bundled popular community firmwares. |
 | 17 | **FM-1 Browser Simulator by Jake Handy**<br>[GitHub](https://github.com/jakehandy/fm1-browser-simulator) \| [Live page](https://jakehandy.github.io/fm1-browser-simulator/)<br>**License:** Open Source (MIT). | Play any M-VAVE FM-1 firmware in a web browser from an .rfm1 file, with the screen, sound, keys, encoders, buttons and lights. |
 
-### 3.5. Web Editors, Patch Librarians & Companion Utilities
+### 1.5. Web Editors, Patch Librarians & Companion Utilities
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -132,7 +132,7 @@ Useful open-source tools, documentation, and SDK repositories:
 * **[RKTRL](https://noir-echo.github.io/RKTRL/):** Android MIDI controller and sequencer for external instruments over USB or Bluetooth MIDI.
 * **[AISLING add-on screen](https://aisling.stephen8n.com/screen/):** DIY touchscreen companion for a larger display and controls with AISLING; uses its screen-reader protocol.
 
-### 3.6. Developer Frameworks, UI Designers & Curated Collections
+### 1.6. Developer Frameworks, UI Designers & Curated Collections
 
 | # | Name, Author, License & Links | Description & Features |
 |---|-------------------------------|------------------------|
@@ -149,7 +149,7 @@ Useful open-source tools, documentation, and SDK repositories:
 | 11 | **fm1-firmware-collection by 2bbb**<br>[GitHub](https://github.com/2bbb/fm1-firmware-collection) | **Concept:** Automated aggregation repository linking all open-source community M-VAVE FM-1 firmwares as Git submodules with continuous integration matrix compilation. |
 | 12 | **mvave-fm1 Claude Skills & Podman Build Container by Max Fridbe (maxfridbe)**<br>[GitHub](https://github.com/maxfridbe/mvave-fm1)<br>**License:** Open Source. | **Concept:** Ready-to-use AI agent skills for Claude Code alongside an automated Podman/Docker build environment for the M-VAVE FM-1.<br>**Features:** Bundles two modular Claude skills (`mvave-fm1-firmware` for backing up, flashing, restoring, and recovery; `mvave-fm1-software-development` for writing firmware with JieLi AC791N hardware APIs, memory maps, and safety rules), complemented by a hash-pinned Podman container image compiling Dinghy, Felucca, and ORBIT in headless CI without local toolchain pollution. |
 
-### 3.7. Custom Soundbanks & Preset Collections
+### 1.7. Custom Soundbanks & Preset Collections
 
 
 Dedicated sound banks, commercial patches, and SysEx preset packs tailored for the M-VAVE FM-1:
@@ -160,7 +160,7 @@ Dedicated sound banks, commercial patches, and SysEx preset packs tailored for t
 | 2 | **FM-1 Banks by mene311**<br>[GitHub](https://github.com/mene311/fm1-banks) | **Format:** 26 curated, themed banks of 32 DX7 voices (832 patches total) formatted specifically for the M-VAVE FM-1.<br>**Sound Categories:** Includes Synthwave, Acid, Techno, Vintage Drums, Ambient, Industrial, and Classic FM collections, bundled with a Python SysEx batch transmission tool for rapid flashing. |
 | 3 | **Aquanode Soundscapes by aquanodemusic**<br>[GitHub](https://github.com/aquanodemusic/aquanode-soundscapes) | **Format:** Free sound design collections and DX7 SysEx banks tailored for the FM-1.<br>**Sound Design:** Atmospheric soundscapes, custom FM timbres, and recreations of Ekhozone's Infinite Cycles patches, optimized for transmission via FM1 Editor & Librarian. |
 
-### 3.8. Firmware Hubs, Web Directories & Online Installers
+### 1.8. Firmware Hubs, Web Directories & Online Installers
 
 Community hubs, live directory dashboards, web-based flashers, and metadata registries tracking and installing M-VAVE FM-1 custom firmwares:
 
@@ -174,7 +174,7 @@ Community hubs, live directory dashboards, web-based flashers, and metadata regi
 | 6 | **altstrument: M-VAVE FM-1 Directory**<br>[Project Link](https://altstrument.org/devices/m-vave-fm-1) | Open-source device registry and custom firmware catalog for the M-VAVE FM-1 tracking 90+ firmwares, companion tools, licenses, release histories, and brick-risk flags.<br>--- |
 
 
-### 3.9. Related SMK-37 Resources
+### 1.9. Related SMK-37 Resources
 
 These resources target the SMK-37 family, not the FM-1:
 
@@ -184,7 +184,7 @@ These resources target the SMK-37 family, not the FM-1:
 
 ---
 
-## 4. Documentation, Protocols & Guides
+## 2. Documentation, Protocols & Guides
 
 Comprehensive technical references and community guides:
 
@@ -204,7 +204,7 @@ Comprehensive technical references and community guides:
 
 ---
 
-## 6. Articles, Reviews & Community Analyses
+## 3. Articles, Reviews & Community Analyses
 
 Articles and press coverage detailing community custom firmwares and feature overhauls:
 
@@ -220,7 +220,7 @@ Articles and press coverage detailing community custom firmwares and feature ove
 
 ---
 
-## 7. Community Hubs & Discussions
+## 4. Community Hubs & Discussions
 
 Where the M-VAVE FM-1 community discusses reverse engineering, troubleshooting, and new releases:
 
