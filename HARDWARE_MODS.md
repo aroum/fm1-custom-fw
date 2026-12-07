@@ -48,6 +48,10 @@ Community hardware modifications, 3D-printable enclosures, ergonomic upgrades, a
     * **Concept:** Solderless hardware add-on PCB that adds a **microSD card slot** to the M-VAVE FM-1 and SMK-37 by tapping inline with the display ribbon cable—no permanent soldering to the mainboard required.
     * **Features:** Works with `m-bootloader` and `m-apps` to boot RAM-resident apps, play MP3s, and swap full flash firmware slots directly from the SD card.
 
+11. **[Drop-in ESP32-S3 Motherboard (16× Flash & 8 MB PSRAM / MF2 Blue Board)](https://www.reddit.com/r/synthdiy/comments/1yea8wc/a_dropin_mvave_fm1_motherboard_with_16_the_flash/):**
+    * **Concept:** Drop-in replacement motherboard for the M-VAVE FM-1 that retains the stock enclosure, 240×240 display, battery, speaker, and silicone keybed while replacing the core JieLi AC791N SoC.
+    * **Hardware Specs:** Powered by an **ESP32-S3** with **8 MB PSRAM** and **16× flash storage (16 MB)**, plus integrated extras such as an onboard microphone and 3-axis accelerometer.
+
 ---
 
 *Related documents: [README.md](README.md) (Custom Firmwares Catalog) | [REVERSE_ENGINEERING.md](REVERSE_ENGINEERING.md) (Hardware & OTA Protocol Reference) | [OFFICIAL_FIRMWARE.md](OFFICIAL_FIRMWARE.md) (Stock Firmware Reference).*
