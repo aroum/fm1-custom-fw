@@ -52,6 +52,9 @@ Community hardware modifications, 3D-printable enclosures, ergonomic upgrades, a
     * **Concept:** Drop-in replacement motherboard for the M-VAVE FM-1 that retains the stock enclosure, 240×240 display, battery, speaker, and silicone keybed while replacing the core JieLi AC791N SoC.
     * **Hardware Specs:** Powered by an **ESP32-S3** with **8 MB PSRAM** and **16× flash storage (16 MB)**, plus integrated extras such as an onboard microphone and 3-axis accelerometer.
 
+12. **[Direct External Microphone Hardware Mod](https://www.reddit.com/r/MVaveFM1/comments/1yexqup/i_connected_an_external_microphone_directly_to_fm1/):**
+    * **Concept:** Hardware modification connecting an external microphone directly to the M-VAVE FM-1 for direct audio sampling and vocal input without external USB audio interfaces.
+
 ---
 
 *Related documents: [README.md](README.md) (Custom Firmwares Catalog) | [REVERSE_ENGINEERING.md](REVERSE_ENGINEERING.md) (Hardware & OTA Protocol Reference) | [OFFICIAL_FIRMWARE.md](OFFICIAL_FIRMWARE.md) (Stock Firmware Reference).*
