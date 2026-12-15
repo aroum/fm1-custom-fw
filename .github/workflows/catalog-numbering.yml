@@ -1,0 +1,26 @@
+name: Catalog numbering
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  catalog-numbering:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the base validator
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Fetch the pull request snapshot
+        uses: actions/checkout@v5
+        with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/head
+          path: pr-snapshot
+          persist-credentials: false
+      - name: Check numbered catalog tables
+        run: python3 -I .github/check-catalog-numbering.py pr-snapshot
