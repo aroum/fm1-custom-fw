@@ -13,6 +13,12 @@
     table { width: 100%; border-collapse: collapse; }
     th, td { padding: .65rem .85rem; border: 1px solid GrayText; text-align: left; vertical-align: top; }
     th { background: color-mix(in srgb, CanvasText 8%, Canvas); }
+    [hidden] { display: none !important; }
+    .catalog-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; padding: 1rem; margin-block: 1rem; border: 1px solid GrayText; border-radius: .5rem; }
+    .catalog-controls label { display: grid; gap: .25rem; }
+    .catalog-controls :is(input, select, button) { font: inherit; padding: .4rem; }
+    .catalog-search { flex: 1 1 15rem; }
+    .catalog-count { flex-basis: 100%; margin: 0; }
     blockquote { margin-inline: 0; padding-inline: 1rem; border-inline-start: 3px solid GrayText; }
   </style>
 </head>
@@ -25,16 +31,25 @@
     <a href="{{ '/REVERSE_ENGINEERING.html' | relative_url }}">Technical reference</a>
   </nav>
   <main>{{ content }}</main>
-  <script>
-    for (const table of document.querySelectorAll('main table')) {
-      const wrapper = document.createElement('div');
-      wrapper.className = 'table-scroll';
-      wrapper.tabIndex = 0;
-      wrapper.setAttribute('role', 'region');
-      wrapper.setAttribute('aria-label', 'Scrollable table');
-      table.before(wrapper);
-      wrapper.append(table);
-    }
-  </script>
+  <template id="catalog-controls">
+    <form class="catalog-controls" role="search" aria-label="Search catalog tables">
+      <label class="catalog-search">Search entries
+        <input name="query" type="search" placeholder="Name, author, feature or link">
+      </label>
+      <label>Category
+        <select name="category"><option value="">All categories</option></select>
+      </label>
+      <label>Sort within category
+        <select name="sort">
+          <option value="original">Catalog order</option>
+          <option value="asc">Name (A–Z)</option>
+          <option value="desc">Name (Z–A)</option>
+        </select>
+      </label>
+      <button type="reset">Clear filters</button>
+      <p class="catalog-count" role="status"></p>
+    </form>
+  </template>
+  <script src="{{ '/assets/catalog.js' | relative_url }}" defer></script>
 </body>
 </html>
