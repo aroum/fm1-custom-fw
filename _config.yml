@@ -1,0 +1,21 @@
+title: M-VAVE FM-1 Resource Hub
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+readme_index:
+  remove_originals: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: catalog
+exclude:
+  - M-UPGRADE-FM1.app
+  - fm1_flasher.py
+  - fm1_sysex_scanner.py
+  - pyproject.toml
+  - uv.lock

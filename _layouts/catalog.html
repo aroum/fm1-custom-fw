@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <style>
+    :root { color-scheme: light dark; font: 100%/1.6 system-ui, sans-serif; }
+    body { max-width: 76rem; margin: auto; padding: 1rem clamp(1rem, 4vw, 3rem); }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; padding-block: 1rem; }
+    img { max-width: 100%; height: auto; }
+    pre, .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem .85rem; border: 1px solid GrayText; text-align: left; vertical-align: top; }
+    th { background: color-mix(in srgb, CanvasText 8%, Canvas); }
+    blockquote { margin-inline: 0; padding-inline: 1rem; border-inline-start: 3px solid GrayText; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Documentation">
+    <a href="{{ '/' | relative_url }}">Firmware catalog</a>
+    <a href="{{ '/RESOURCES.html' | relative_url }}">Resources</a>
+    <a href="{{ '/OFFICIAL_FIRMWARE.html' | relative_url }}">Official firmware</a>
+    <a href="{{ '/HARDWARE_MODS.html' | relative_url }}">Hardware mods</a>
+    <a href="{{ '/REVERSE_ENGINEERING.html' | relative_url }}">Technical reference</a>
+  </nav>
+  <main>{{ content }}</main>
+  <script>
+    for (const table of document.querySelectorAll('main table')) {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'table-scroll';
+      wrapper.tabIndex = 0;
+      wrapper.setAttribute('role', 'region');
+      wrapper.setAttribute('aria-label', 'Scrollable table');
+      table.before(wrapper);
+      wrapper.append(table);
+    }
+  </script>
+</body>
+</html>
