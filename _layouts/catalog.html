@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | default: site.title | escape }}</title>
+  <title>FM1 — {{ page.title | default: site.title | escape }}</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000000'/%3E%3Ctext x='32' y='43' font-family='Arial, Helvetica, sans-serif' font-size='24' font-weight='bold' text-anchor='middle' fill='%23FFFFFF'%3EFM1%3C/text%3E%3C/svg%3E">
   <script>
     (function () {
       var t = localStorage.getItem("fm1-theme");
@@ -71,6 +72,14 @@
       padding: 8px 14px;
       background: var(--panel);
       border-bottom: 1px solid var(--border);
+    }
+    .site-brand {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      padding: 0 8px;
+      letter-spacing: .02em;
     }
     .site-nav {
       display: flex;
@@ -316,6 +325,7 @@
 </head>
 <body class="site-page">
   <header class="site-header">
+    <a class="site-brand" href="{{ '/' | relative_url }}">FM1</a>
     <nav class="site-nav" aria-label="Documentation">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Firmware catalog</a>
       <a href="{{ '/RESOURCES.html' | relative_url }}"{% if page.url == '/RESOURCES.html' %} aria-current="page"{% endif %}>Resources</a>
