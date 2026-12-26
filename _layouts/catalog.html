@@ -79,17 +79,19 @@
       gap: 4px;
     }
     .site-nav a {
-      padding: 6px 10px;
-      border-radius: 6px;
-      color: var(--text);
+      padding: 10px 12px;
+      border-bottom: 2px solid transparent;
+      border-radius: 0;
+      color: var(--muted);
       text-decoration: none;
       font-size: 14px;
       font-weight: 500;
+      white-space: nowrap;
     }
-    .site-nav a:hover { background: var(--panel-2); }
+    .site-nav a:hover { color: var(--text); }
     .site-nav a[aria-current="page"] {
-      color: var(--accent);
-      background: var(--panel-2);
+      color: var(--text);
+      border-bottom-color: var(--accent);
       font-weight: 600;
     }
     .site-actions {
