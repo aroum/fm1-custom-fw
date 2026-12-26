@@ -62,6 +62,107 @@ if (docsSidebar && docsNav) {
   }
 }
 
+const openSearch = document.getElementById("openSearch");
+const searchModifier = document.getElementById("searchModifier");
+const docsSearch = document.getElementById("docsSearch");
+const searchQuery = document.getElementById("searchQuery");
+const searchStatus = document.getElementById("searchStatus");
+const searchResults = document.getElementById("searchResults");
+
+if (searchModifier && !/Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent)) {
+  searchModifier.textContent = "Ctrl";
+}
+
+if (openSearch && docsSearch && searchQuery && searchStatus && searchResults) {
+  const searchItems = [];
+  let currentSection = document.querySelector("main h1")?.textContent.trim() || document.title;
+
+  for (const el of document.querySelectorAll("main h2, main h3, main tbody tr, main p, main li")) {
+    if (el.tagName === "H2" || el.tagName === "H3") {
+      currentSection = el.textContent.trim();
+      if (el.id) {
+        searchItems.push({
+          title: currentSection,
+          meta: "Section",
+          text: currentSection.toLowerCase(),
+          target: el,
+        });
+      }
+      continue;
+    }
+    if (el.tagName === "TR") {
+      const name = el.cells[1]?.querySelector("strong")?.textContent || el.cells[1]?.textContent || el.cells[0]?.textContent || "";
+      const text = el.textContent.replace(/\s+/g, " ").trim();
+      if (text) {
+        searchItems.push({
+          title: name.trim() || text.slice(0, 60),
+          meta: `${currentSection} · ${text.slice(0, 110)}`,
+          text: text.toLowerCase(),
+          target: el,
+        });
+      }
+      continue;
+    }
+    if (el.closest("table")) continue;
+    const text = el.textContent.replace(/\s+/g, " ").trim();
+    if (text.length > 20) {
+      searchItems.push({
+        title: text.slice(0, 72) + (text.length > 72 ? "…" : ""),
+        meta: currentSection,
+        text: text.toLowerCase(),
+        target: el,
+      });
+    }
+  }
+
+  function renderSearch() {
+    const terms = searchQuery.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    searchResults.innerHTML = "";
+    if (!terms.length) {
+      searchStatus.textContent = `${searchItems.length} searchable items on this page.`;
+      return;
+    }
+    const matches = searchItems.filter((item) => terms.every((t) => item.text.includes(t))).slice(0, 30);
+    searchStatus.textContent = matches.length ? `Showing ${matches.length} result${matches.length === 1 ? "" : "s"}` : "No matching results.";
+    for (const item of matches) {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = "#";
+      a.textContent = item.title;
+      const small = document.createElement("small");
+      small.textContent = item.meta;
+      a.append(small);
+      a.addEventListener("click", (event) => {
+        event.preventDefault();
+        docsSearch.close();
+        item.target.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+      li.append(a);
+      searchResults.append(li);
+    }
+  }
+
+  function triggerSearch() {
+    docsSearch.showModal();
+    searchQuery.focus();
+    searchQuery.select();
+    renderSearch();
+  }
+
+  openSearch.addEventListener("click", triggerSearch);
+  searchQuery.addEventListener("input", renderSearch);
+  docsSearch.addEventListener("click", (event) => {
+    if (event.target === docsSearch) docsSearch.close();
+  });
+  document.addEventListener("keydown", (event) => {
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+      event.preventDefault();
+      if (docsSearch.open) docsSearch.close();
+      else triggerSearch();
+    }
+  });
+}
+
 const groups = [];
 let heading;
 for (const element of document.querySelectorAll("main h2, main h3, main h4, main table")) {

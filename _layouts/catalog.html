@@ -148,6 +148,64 @@
     .site-preference-row button:hover { border-color: var(--accent); }
     .site-preference-actions { justify-content: flex-end; }
 
+    .docs-search-trigger {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      height: var(--site-control-height);
+      padding: 0 9px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--panel-2);
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .docs-search-trigger:hover { border-color: var(--accent); }
+    .docs-search-trigger svg { width: 16px; height: 16px; }
+    .docs-search-trigger kbd {
+      padding: 1px 4px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--panel);
+      color: var(--text);
+      font-size: 12px;
+    }
+    .docs-search {
+      width: min(570px, calc(100vw - 28px));
+      max-height: 75dvh;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--panel);
+      color: var(--text);
+    }
+    .docs-search::backdrop { background: #0009; }
+    .docs-search-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .docs-search input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+    }
+    .docs-search input:focus { border-color: var(--accent); outline: none; }
+    .docs-search [role="status"] { color: var(--muted); margin: 8px 0; font-size: 13px; }
+    .docs-search ul { margin: 0; padding: 0; list-style: none; max-height: 48dvh; overflow: auto; }
+    .docs-search li + li { border-top: 1px solid var(--border); }
+    .docs-search li a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 5px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .docs-search li a:hover { background: var(--panel-2); }
+    .docs-search small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+
     .docs-layout {
       min-height: calc(100dvh - var(--site-header-height));
       display: grid;
@@ -263,6 +321,10 @@
       <a href="{{ '/HARDWARE_MODS.html' | relative_url }}"{% if page.url == '/HARDWARE_MODS.html' %} aria-current="page"{% endif %}>Hardware mods</a>
       <a href="{{ '/REVERSE_ENGINEERING.html' | relative_url }}"{% if page.url == '/REVERSE_ENGINEERING.html' %} aria-current="page"{% endif %}>Technical reference</a>
     </nav>
+    <button class="docs-search-trigger" id="openSearch" type="button" aria-keyshortcuts="Meta+K Control+K">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+      <span>Search</span><kbd id="searchModifier">⌘</kbd><kbd>K</kbd>
+    </button>
     <div class="site-actions">
       <button id="siteSettings" class="site-icon" type="button" aria-label="Settings" title="Settings">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4l.6 2.3 2 .9 2.2-.7 2 3.5-1.6 1.7v2.6l1.6 1.7-2 3.5-2.2-.7-2 .9L14 21h-4l-.6-2.3-2-.9-2.2.7-2-3.5 1.6-1.7v-2.6L3.2 9l2-3.5 2.2.7 2-.9z"/><circle cx="12" cy="12" r="3"/></svg>
@@ -301,6 +363,15 @@
       <p class="catalog-count" role="status"></p>
     </form>
   </template>
+  <dialog id="docsSearch" class="docs-search" aria-labelledby="searchTitle">
+    <form method="dialog" class="docs-search-header">
+      <label id="searchTitle" for="searchQuery">Search page</label>
+      <button type="submit" class="site-icon" aria-label="Close search">×</button>
+    </form>
+    <input id="searchQuery" type="search" placeholder="Search headings, tools, or text" autocomplete="off">
+    <p id="searchStatus" role="status"></p>
+    <ul id="searchResults"></ul>
+  </dialog>
   <dialog id="sitePreferences" class="site-preferences" aria-labelledby="sitePreferencesTitle">
     <form method="dialog">
       <h2 id="sitePreferencesTitle">Settings</h2>
