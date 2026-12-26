@@ -1042,6 +1042,7 @@ Firmwares featuring original sound engines, written-from-scratch architectures, 
 | 30 | **dungeon-tracker by bourbonwx**<br>[GitHub](https://github.com/bourbonwx/dungeon-tracker) | Community M-VAVE FM-1 project listed on [fm1-editor.com](https://fm1-editor.com/firmware/). |
 | 31 | **cozy-fm1-games by gaskb**<br>[GitHub](https://github.com/gaskb/cozy-fm1-games) | Community M-VAVE FM-1 project listed on [fm1-editor.com](https://fm1-editor.com/firmware/). |
 | 32 | **fm1-games by nucleoid**<br>[GitHub](https://github.com/nucleoid/fm1-games) | Community M-VAVE FM-1 project listed on [fm1-editor.com](https://fm1-editor.com/firmware/). |
+| 33 | **The Theremin Files by Owi Mahn (ascorbin)**<br>[GitHub](https://github.com/ascorbin/the-theremin-files-fm1) \| [Web Installer (German page)](https://owimahn.de/the-theremin-files/#fm1) \| [Releases](https://github.com/ascorbin/the-theremin-files-fm1/releases)<br>**License:** Open Source (MIT) for the code; story and artwork © Owi Mahn and Laura Baginski. Built on `fm1-base` and `felucca-bsp`. | **Concept:** Platform game: Clara sneaks into Area 51 to free Iwor and destroy the Hypertheremin.<br>**Features:** Two versions with 4 and 12 levels, guards, robots, drones, lasers, ice, magma, secret rooms and highscores typed on the keys; music played live on six-operator FM voices in eight styles, effects tuned to the music, picture size on KNOB 4.<br>**Hardware:** Early version. `P25Q80` (`0x856014`) and `UC25HQ80` (`0xB36014`) flash chips are supported in code. |
 
 ### 4. Stock Firmware Patchers & Binary Mods
 
