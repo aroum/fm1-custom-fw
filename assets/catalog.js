@@ -1,12 +1,35 @@
 "use strict";
 
 const themeToggle = document.getElementById("themeToggle");
+const siteSettings = document.getElementById("siteSettings");
+const sitePreferences = document.getElementById("sitePreferences");
+const themeSelect = document.getElementById("themeSelect");
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  localStorage.setItem("fm1-theme", theme);
+  if (themeSelect) themeSelect.value = theme;
+}
+
+if (themeSelect) {
+  themeSelect.value = document.documentElement.dataset.theme || "dark";
+  themeSelect.addEventListener("change", () => setTheme(themeSelect.value));
+}
+
+if (siteSettings && sitePreferences) {
+  siteSettings.addEventListener("click", () => {
+    if (themeSelect) themeSelect.value = document.documentElement.dataset.theme || "dark";
+    sitePreferences.showModal();
+  });
+  sitePreferences.addEventListener("click", (event) => {
+    if (event.target === sitePreferences) sitePreferences.close();
+  });
+}
+
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
     const current = document.documentElement.dataset.theme === "light" ? "light" : "dark";
-    const next = current === "light" ? "dark" : "light";
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("fm1-theme", next);
+    setTheme(current === "light" ? "dark" : "light");
   });
 }
 

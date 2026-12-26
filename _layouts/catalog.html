@@ -116,6 +116,38 @@
     .site-icon .theme-moon, :root[data-theme="light"] .site-icon .theme-sun { display: none; }
     :root[data-theme="light"] .site-icon .theme-moon { display: block; }
 
+    dialog.site-preferences {
+      box-sizing: border-box;
+      width: min(400px, calc(100% - 32px));
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--panel);
+      color: var(--text);
+    }
+    .site-preferences::backdrop { background: #0008; }
+    .site-preferences h2 { margin: 0 0 12px; font-size: 17px; }
+    .site-preference-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .site-preference-row + .site-preference-row { margin-top: 12px; }
+    .site-preference-row select, .site-preference-row button {
+      min-height: var(--site-control-height);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--panel-2);
+      color: var(--text);
+      font: inherit;
+      padding: 4px 10px;
+    }
+    .site-preference-row select { width: 55%; }
+    .site-preference-row button { cursor: pointer; }
+    .site-preference-row button:hover { border-color: var(--accent); }
+    .site-preference-actions { justify-content: flex-end; }
+
     .docs-layout {
       min-height: calc(100dvh - var(--site-header-height));
       display: grid;
@@ -232,6 +264,12 @@
       <a href="{{ '/REVERSE_ENGINEERING.html' | relative_url }}"{% if page.url == '/REVERSE_ENGINEERING.html' %} aria-current="page"{% endif %}>Technical reference</a>
     </nav>
     <div class="site-actions">
+      <button id="siteSettings" class="site-icon" type="button" aria-label="Settings" title="Settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4l.6 2.3 2 .9 2.2-.7 2 3.5-1.6 1.7v2.6l1.6 1.7-2 3.5-2.2-.7-2 .9L14 21h-4l-.6-2.3-2-.9-2.2.7-2-3.5 1.6-1.7v-2.6L3.2 9l2-3.5 2.2.7 2-.9z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+      <a id="siteGitHub" class="site-icon" href="https://github.com/aroum/fm1-custom-fw" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
       <button id="themeToggle" class="site-icon" type="button" aria-label="Toggle color theme" title="Toggle color theme">
         <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
         <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -263,6 +301,22 @@
       <p class="catalog-count" role="status"></p>
     </form>
   </template>
+  <dialog id="sitePreferences" class="site-preferences" aria-labelledby="sitePreferencesTitle">
+    <form method="dialog">
+      <h2 id="sitePreferencesTitle">Settings</h2>
+      <div class="site-preference-row">
+        <label for="themeSelect">Theme</label>
+        <select id="themeSelect">
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+          <option value="graphite">Graphite</option>
+        </select>
+      </div>
+      <div class="site-preference-row site-preference-actions">
+        <button type="submit">Close</button>
+      </div>
+    </form>
+  </dialog>
   <script src="{{ '/assets/catalog.js' | relative_url }}" defer></script>
 </body>
 </html>
