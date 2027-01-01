@@ -1004,6 +1004,7 @@ Firmwares featuring original sound engines, written-from-scratch architectures, 
 | 807 | **LiuShang (流觞)**<br>[Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1yyiq5v/another_firmware_for_traditional_chinese_music/)<br>**License:** Open Source. Built on SiZhu. | **Concept:** Generative traditional Chinese music firmware for the M-VAVE FM-1.<br>**Features:** Uses algorithmic improvisation rules based on motifs from ancient Chinese compositions to autonomously play variations or answer live user input. |
 | 808 | **PAW (v1.4)**<br>[Reddit Announcement (v1.4)](https://www.reddit.com/r/MVaveFM1/comments/1yybj0f/paw_14_is_out_now_with_a_new_website_too/) | **Concept:** Custom synthesizer and groovebox firmware (`v1.4`) for the M-VAVE FM-1 with companion website. |
 | 809 | **PUNTO-1**<br>[Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1yy9tom/punto1_a_free_firmware_for_the_mvave_fm1_inspired/)<br>**License:** Freeware / Open Source. | **Concept:** Experimental firmware inspired by *Angine de Poitrine* for the M-VAVE FM-1.<br>**Features:** Three odd-meter loops, microtonal quarter tones, and an interactive drummer that follows your playing. |
+| 810 | **SubVave**<br>[Reddit Announcement](https://www.reddit.com/r/MVaveFM1/comments/1yyyyl6/subvave_a_subharmoniconinspired_firmware_for_the/) | **Concept:** Moog Subharmonicon-inspired polyrhythmic subharmonic synthesizer firmware for the M-VAVE FM-1. |
 
 ### 2. Modular Firmware Platforms & Builders
 
